@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<Authors>MiegoLive</Authors>
+		<Company>MiegoLive</Company>
+		<PackageId>AcfunCloudEmoji.Helper</PackageId>
+		<Version>1.0.0.0</Version>
+		<PackageDescription>AcFun 直播间“云表情” SDK</PackageDescription>
+		<IsPackable>True</IsPackable>
+		<RepositoryType>git</RepositoryType>
+		<RepositoryUrl>https://github.com/MiegoLive/AcfunCloudEmoji</RepositoryUrl>
+		<ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+		<CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+		<DebugType>Embedded</DebugType>
+		<AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>
+	</PropertyGroup>
+</Project>
